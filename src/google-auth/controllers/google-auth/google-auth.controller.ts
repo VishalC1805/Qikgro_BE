@@ -370,8 +370,8 @@ export class GoogleAuthController {
   // @Get('/channel')
   async getChannelData(@Res() res: Response) {
     try {
-     console.log("GOOGLE CONTROLLER ADD ACCESS TOKEN")
-      const token = "PUT_YOUR_GOOGLE_ACCESS_TOKEN"
+      console.log("GOOGLE CONTROLLER ADD ACCESS TOKEN");
+      const token = "PUT_YOUR_GOOGLE_ACCESS_TOKEN";
          const data = await this.googleAuthService.gettingChannelDataFromYoutube(
         token,
       );
