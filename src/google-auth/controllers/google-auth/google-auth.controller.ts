@@ -191,8 +191,9 @@ export class GoogleAuthController {
   @Post('/demography')
   async testDemography(@Res() res: Response, @Req() req: Request) {
     try {
-      const access_token =
-        'ya29.a0AfB_byBuIfKLr2FTcgmtHwFwjsoOFcyWsyZUjQkaQVKL-uOEfGKnKEu1-4HVQJv0kEzma6fT07aNb6WgsgkmV3Q4qtSm4ByjGul3AnK9z4bNRz1f3FVquf6X1R6-lAmp631BATUISnz30Hj7SPXzCp8PqRTw3EFdRN1paCgYKAeESARESFQHGX2MiDM0vFRVdo2FaYLJoTvGVaw0171';
+      console.log("GOOGLE CONTROLLER ADD ACCESS TOKEN")
+      const access_token = "PUT_YOUR_GOOGLE_ACCESS_TOKEN"
+       
       const channelDemography = await this.getChannelDemography(access_token);
       const channel_details =
         await this.googleAuthService.getChannelsDetailsById(1);
@@ -369,9 +370,9 @@ export class GoogleAuthController {
   // @Get('/channel')
   async getChannelData(@Res() res: Response) {
     try {
-      const token =
-        'ya29.a0AfB_byBRvtqm0qjieZuemsGj9sLuvdn8A0-5js2hBG_clbnO5pqH2fRMq3mGn-M3_qpKV1_XU8yEut9ImpNTl-rStlcTTpu_eA4HvCv_YAl8kC2Nqtk4zZCP0el31hxV_Z6XfbWE1KTdYRsIUPPb7PsQhQdKCKUM_-4qaCgYKATsSARESFQHGX2Mia95gq3_BbuP-rloFNjz75g0171';
-      const data = await this.googleAuthService.gettingChannelDataFromYoutube(
+     console.log("GOOGLE CONTROLLER ADD ACCESS TOKEN")
+      const token = "PUT_YOUR_GOOGLE_ACCESS_TOKEN"
+         const data = await this.googleAuthService.gettingChannelDataFromYoutube(
         token,
       );
       res.status(200).send(data);
