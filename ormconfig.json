@@ -1,0 +1,32 @@
+[
+  {
+    "name": "dev",
+    "type": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "username": "root",
+    "password": "pass1234",
+    "database": "qikgro",
+    "entities": ["dist/**/*.entity{ .ts,.js}"],
+    "synchronize": true,
+    "migrations": ["dist/migrations/*{.ts,.js}"],
+    "cli": {
+      "migrationDir": "src/migrations"
+    }
+  },
+  {
+    "name": "prod",
+    "type": "mysql",
+    "host": "mysqldb",
+    "port": 3307,
+    "username": "root",
+    "password": "pass1234",
+    "database": "qikgro",
+    "entities": ["dist/**/*.entity{ .ts,.js}"],
+    "synchronize": true,
+    "migrations": ["dist/migrations/*{.ts,.js}"],
+    "cli": {
+      "migrationDir": "src/migrations"
+    }
+  }
+]
